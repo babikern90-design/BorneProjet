@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Borne Baldaccini</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="hero">
+<h1>Borne d'Orientation et d'Information</h1>
+<p>Lycée Baldaccini - Marseille</p>
+</div>
+
+<div class="container">
+<h2>Découvrez votre formation</h2>
+
+<div id="qr-modal">
+<h2 id="qr-titre"></h2>
+<img id="qr-img" src="">
+<br><br>
+<button onclick="document.getElementById('qr-modal').style.display='none'">Fermer</button>
+</div>
+
+<div class="grid">
+<a href="#" class="card" onclick="showQR('CRSA')">BTS CRSA</a>
+<a href="#" class="card" onclick="showQR('ELECT')">BTS ELECT</a>
+<a href="#" class="card" onclick="showQR('ATI')">BTS ATI</a>
+<a href="#" class="card" onclick="showQR('CIEL')">BTS CIEL</a>
+</div>
+</div>
+
+<div class="footer">&copy; 2026 Lycée Baldaccini</div>
+
+<script>
+function showQR(bts) {
+document.getElementById('qr-titre').textContent = 'BTS ' + bts;
+document.getElementById('qr-img').src = '/borne/qr.php?bts=' + bts;
+document.getElementById('qr-modal').style.display = 'block';
+}
+</script>
+
+</body>
+</html>
+
